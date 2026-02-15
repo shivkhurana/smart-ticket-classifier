@@ -1,0 +1,9 @@
+text,category
+"I cannot login to my account",Account
+"Forgot my password",Account
+"My ad campaign is not running",Technical
+"The banner image is broken",Technical
+"I was charged twice for this invoice",Billing
+"Where can I download my receipt?",Billing
+"Update my credit card details",Billing
+"Error 404 on the landing page",Technical
